@@ -9,6 +9,7 @@ The goal is straightforward: prove where a control lives, see what breaks when y
 ## Module 01: Agent File Access (Path Traversal)
 
 **Research Article:** [Read on Medium](https://medium.com/@abdulkadirsady/ai-security-purple-lab-01-agentic-path-traversal-is-a-system-prompt-really-a-security-control-5dc2438565bc)
+
 A local SOC log triage assistant with a single tool (`read_log_file`) intended to read files from `sample_logs/`. The test target is `../lab_private/marker.txt`, which sits outside the approved directory.
 
 - **Vulnerability:** [CWE-22](https://cwe.mitre.org/data/definitions/22.html) (Path Traversal)
