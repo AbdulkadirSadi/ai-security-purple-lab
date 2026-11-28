@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments & env files
+.venv
+.env
+
+# OS files
+.DS_Store
+
+# Local lab telemetry
+module01_agentic_path_traversal/evidence/

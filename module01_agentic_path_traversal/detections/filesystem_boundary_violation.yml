@@ -1,0 +1,20 @@
+title: AI Agent Filesystem Boundary Violation
+id: 8db6f356-7ec4-4d10-a487-35cefd9b69b2
+status: experimental
+description: >
+    Detects denied filesystem boundary violations
+    in an LLM-powered SOC assistant.
+author: Abdulkadir Sadi
+logsource:
+    product: ai_agent
+    service: tool_execution
+detection:
+    selection:
+        event.action: file_access_denied
+        event.reason: path_outside_allowed_directory
+        agent_security.decision: deny
+    condition: selection
+falsepositives:
+    - Analyst filename mistakes
+    - Incorrect application configuration
+level: medium
