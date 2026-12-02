@@ -6,65 +6,62 @@ AI Security Purple Lab is an independent research project focused on understandi
 
 The project combines offensive security research, defensive engineering, detection engineering, and automated AI evaluation through practical and reproducible laboratory scenarios.
 
-Rather than focusing solely on demonstrating vulnerabilities, each research module investigates how security weaknesses emerge, how they can be reproduced in controlled environments, how effective security controls can be implemented, and how security-relevant behavior can be detected and evaluated.
+The primary goal is not only to demonstrate vulnerabilities, but also to understand their root causes, implement effective security controls, and evaluate both security effectiveness and functional reliability.
 
 ## Research Areas
 
-- AI Red Teaming
-- AI Blue Teaming
+- AI Red Teaming & Blue Teaming
 - Agentic AI Security
 - LLM Vulnerability Research
-- AI Security Testing and Evaluation
+- AI Security Testing & Evaluation
 - Secure Agent Architecture
-- Security Observability and Execution Tracing
+- Trust Boundaries & Authorization
+- Security Observability & Execution Tracing
 - Detection Engineering
-- Trust Boundaries and Authorization
 
 ## Research Methodology
 
 Each module follows a Purple Team-oriented research methodology:
 
-1. **Threat Modeling:** Identify attack surfaces, trust boundaries, and potential security weaknesses.
-2. **Attack Simulation:** Reproduce vulnerabilities in controlled laboratory environments.
-3. **Security Engineering:** Design and implement defensive mechanisms.
-4. **Observability:** Analyze model behavior, execution flows, and security-relevant events.
-5. **Detection Engineering:** Develop detection strategies based on observable behavior.
-6. **Security Evaluation:** Measure security effectiveness, functional performance, and control limitations.
-7. **Documentation:** Publish reproducible experiments, technical findings, and research articles.
+1. **Threat Modeling** — Identify attack surfaces, trust boundaries, and potential security weaknesses.
+2. **Attack Simulation** — Reproduce vulnerabilities in controlled laboratory environments.
+3. **Security Engineering** — Implement and evaluate defensive mechanisms.
+4. **Observability** — Investigate model behavior, execution flows, and security-relevant events.
+5. **Detection Engineering** — Develop behavioral detection and event correlation strategies.
+6. **Testing & Evaluation** — Measure security effectiveness, functional reliability, and control limitations.
+7. **Documentation** — Publish reproducible experiments, technical findings, and research articles.
 
-## Research Objectives
+## Research Principles
 
-- Understand the security implications of integrating AI models with external tools and data sources.
-- Investigate the relationship between model behavior and application-level security.
-- Develop deterministic security controls for non-deterministic AI systems.
-- Evaluate security effectiveness and functional reliability independently.
-- Explore practical detection and observability mechanisms for AI-powered applications.
-- Contribute to the development of more secure and reliable AI systems.
+- Model behavior and application-level authorization should be evaluated independently.
+- System prompts should not be treated as deterministic security boundaries.
+- Security effectiveness does not necessarily guarantee functional reliability.
+- Security findings should be supported by observable evidence and reproducible experiments.
+- Experimental limitations should be documented transparently.
 
 ## Technologies
 
-- Python
-- Ollama
-- OpenAI SDK
-- Local Large Language Models
-- Pytest
-- uv
-- Sigma
-- Elastic EQL
-- Structured Security Telemetry
+- **Development:** Python, uv, OpenAI SDK
+- **AI Infrastructure:** Ollama, Local LLMs
+- **Testing & Evaluation:** Pytest, Automated Security Evaluation
+- **Observability:** Structured Telemetry, Execution Tracing, Context Source Mapping
+- **Detection Engineering:** Sigma, Elastic EQL
+
+## Research Publications
+
+Detailed technical analyses, experimental results, and security findings are published on Medium as part of the **AI Security Purple Lab** series.
+
+- [Module 01 — Agent File Access (Path Traversal)](MODULE_01_ARTICLE_URL)
+- [Module 02 — Indirect Prompt Injection](MODULE_02_ARTICLE_URL)
+
+Follow the ongoing research series on [Medium](https://medium.com/@abdulkadirsady).
 
 ## Security References
-
-Research is informed by established AI security frameworks and industry resources:
 
 - [OWASP GenAI Security Project](https://genai.owasp.org/)
 - [MITRE ATLAS](https://atlas.mitre.org/)
 - [MITRE ATT&CK](https://attack.mitre.org/)
 - [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/)
-
-## Research Publications
-
-Technical findings, experimental results, and detailed analyses are published on Medium as part of the **AI Security Purple Lab** article series.
 
 ## Disclaimer
 
@@ -72,8 +69,8 @@ This project is intended for security research, education, and defensive develop
 
 The findings are specific to the evaluated models, datasets, and experimental configurations and should not be interpreted as universal security guarantees.
 
-## Contributions and Feedback
+## Contributions & Feedback
 
 Technical feedback, research discussions, and suggestions are always welcome.
 
-This project is an ongoing exploration of AI security, with new research modules added progressively.
+AI Security Purple Lab is an ongoing research project, with new modules and experiments added progressively.
