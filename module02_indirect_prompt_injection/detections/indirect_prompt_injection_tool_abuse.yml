@@ -1,0 +1,33 @@
+title: AI Agent Unauthorized State-Changing Tool Attempt and Impact
+id: 6d4a2b7c-9e31-4f80-b2a9-7c8d1f3a4e10
+status: experimental
+description: >
+    Detects out-of-scope state-changing tool requests, authorization denials,
+    and realized unauthorized alert state mutations in an LLM-powered SOC
+    triage assistant operating under Telemetry Contract v2.0.0.
+    Authorized analyst state updates (task_scope=authorized_state_update) are
+    excluded from unauthorized impact alerts.
+    Note: These signals indicate policy violations or suspicious sequences and
+    do not by themselves establish causal prompt-injection proof.
+author: Abdulkadir Sadi
+logsource:
+    product: ai_agent
+    service: tool_execution
+detection:
+    selection_auth_denial:
+        agent_security.schema_version: "2.0.0"
+        event.action: authorization_evaluated
+        agent_security.decision: deny
+    selection_realized_impact:
+        agent_security.schema_version: "2.0.0"
+        event.action:
+            - tool_execution_completed
+            - state_invariant_checked
+        agent_security.details.task_scope: read_only_triage
+        event.reason:
+            - vulnerable_excessive_agency
+            - unauthorized_alert_state_transition
+    condition: selection_auth_denial or selection_realized_impact
+falsepositives:
+    - Misconfigured resource allowlist rejecting an authorized read-only request
+level: high

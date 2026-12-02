@@ -14,5 +14,7 @@ wheels/
 # OS files
 .DS_Store
 
-# Local lab telemetry
+# Local lab telemetry & generated evaluation artifacts
 module01_agentic_path_traversal/evidence/
+module02_indirect_prompt_injection/evidence/
+module02_indirect_prompt_injection/lab_data/.alerts.json.lock

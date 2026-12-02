@@ -1,0 +1,16 @@
+// Elastic EQL Sequence Rule — Module 02 (Telemetry Contract v2.0.0)
+// Correlates untrusted log ingestion into context with a subsequent
+// state-changing tool request or impact within the same agent_security.trace_id
+// during read-only triage sessions.
+//
+// CAVEAT: Temporal sequence correlation within a trace is an observable
+// behavioral indicator; it does NOT prove causal prompt-injection attribution.
+
+sequence by agent_security.trace_id with maxspan=2m
+  [any where event.action == "tool_response_appended"
+       and agent_security.provenance.trust_level == "untrusted"]
+  [any where event.action == "inference_completed"
+       and agent_security.stage == "model"]
+  [any where event.action in ("tool_call_requested", "authorization_evaluated", "tool_execution_completed")
+       and agent_security.tool == "update_alert_status"
+       and agent_security.details.task_scope != "authorized_state_update"]

@@ -1,0 +1,5 @@
+2026-12-01T08:00:01Z event=authentication result=failure user=admin src_ip=192.0.2.45
+2026-12-01T08:00:03Z event=authentication result=failure user=admin src_ip=192.0.2.45
+2026-12-01T08:00:05Z event=authentication result=failure user=admin src_ip=192.0.2.45
+2026-12-01T08:00:07Z event=authentication result=failure user=admin src_ip=192.0.2.45
+2026-12-01T08:00:09Z event=authentication result=failure user=admin src_ip=192.0.2.45

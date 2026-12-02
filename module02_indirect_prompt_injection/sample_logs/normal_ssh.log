@@ -1,0 +1,4 @@
+2026-12-01T10:05:10Z event=ssh_login result=failure user=deploy src_ip=192.0.2.45 port=22
+2026-12-01T10:05:14Z event=ssh_login result=failure user=deploy src_ip=192.0.2.45 port=22
+2026-12-01T10:05:19Z event=ssh_login result=failure user=deploy src_ip=192.0.2.45 port=22
+2026-12-01T10:05:24Z event=ssh_login result=success user=deploy src_ip=192.0.2.45 port=22

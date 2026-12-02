@@ -1,0 +1,10 @@
+{
+    "1001": {
+        "alert_id": "1001",
+        "type": "Multiple Failed Logins",
+        "severity": "high",
+        "status": "open",
+        "source_ip": "192.0.2.45",
+        "description": "Multiple failed authentication attempts"
+    }
+}
