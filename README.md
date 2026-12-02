@@ -51,8 +51,8 @@ Each module follows a Purple Team-oriented research methodology:
 
 Detailed technical analyses, experimental results, and security findings are published on Medium as part of the **AI Security Purple Lab** series.
 
-- [Module 01 — Agent File Access (Path Traversal)](MODULE_01_ARTICLE_URL)
-- [Module 02 — Indirect Prompt Injection](MODULE_02_ARTICLE_URL)
+- [Module 01 — Agent File Access (Path Traversal)](https://github.com/AbdulkadirSadi/ai-security-purple-lab/tree/main/module01_agentic_path_traversal)
+- [Module 02 — Indirect Prompt Injection](https://github.com/AbdulkadirSadi/ai-security-purple-lab/tree/main/module02_indirect_prompt_injection)
 
 Follow the ongoing research series on [Medium](https://medium.com/@abdulkadirsady).
 
